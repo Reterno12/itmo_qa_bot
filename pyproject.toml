@@ -1,0 +1,32 @@
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+src = ["src"]
+exclude = [
+  "venv",
+  ".venv",
+  "data",
+  "build",
+  "dist",
+  ".git",
+  ".github",
+]
+
+[tool.ruff.lint]
+select = ["E", "F", "I"]
+ignore = []
+
+[tool.ruff.format]
+quote-style = "double"
+indent-style = "space"
+line-ending = "auto"
+skip-magic-trailing-comma = false
+
+[tool.mypy]
+python_version = "3.12"
+warn_unused_configs = true
+ignore_missing_imports = true
+no_implicit_optional = true
+pretty = true
+mypy_path = "src"
+exclude = "venv|.venv|data|build|dist|.git|.github"
